@@ -5,6 +5,6 @@ If you have already used an RPi, then you probably have already downloaded a nec
 3. Create a blank file named 'ssh'.  This will enable the ssh setting on the RPi on first boot, and then will automatically delete the file.
       - For example, commands via a Linux terminal were: 
 ``` 
-cd /media/<name>/boot/ 
+cd /path/to/boot_folder/ 
 touch ssh
 ```
