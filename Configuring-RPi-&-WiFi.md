@@ -8,3 +8,12 @@ If you have already used an RPi, then you probably have already downloaded a nec
 cd /path/to/boot_folder/ 
 touch ssh
 ```
+
+### WiFi Configuration
+After logging into your RPi, we are now able to configure our external WiFi chip with antenna to be in monitor mode. This can be accomplished with a simple `iw` command.  First check the current interface and mode by typing the command, `iwconfig`, into a new terminal. You should notice that the external chip (most likely wlan1) is not currently in monitor mode. We can check the current name of interface wlan1 by typing `iw dev` into the terminal.  In my case, this chip's name designated by the RPi was 'phy1.' We're going to change the interface name as well as the operation mode of 'phy1.' To do this, type the following command to add a new interface and set the chip into monitor mode:
+```
+sudo iw phy phy1 interface add mon1 type monitor
+// check to make sure this action worked
+iw dev
+iwconfig
+```
