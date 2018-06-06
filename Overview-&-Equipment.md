@@ -6,4 +6,7 @@ The following equipment was used for the project:
 * Raspberry Pi 3 Model B V1.2
 * External WiFi adapter capable of "monitor mode"
 * 16GB SD card (complete with Raspbian OS)
-* MySQL and Perl DBI module 
+* MySQL
+* Perl DBI module 
+
+One thing to note is that I am not using the onboard WiFi chip that comes with the newer Raspberry Pis. The reason for this is that the current chipset does not support "monitor mode", which is needed to perform the capturing of probes sent by devices in our case.  The chipset I chose to use was RT5370, more specifically, [this](https://www.amazon.com/gp/product/B00H95C0A2/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1) WiFi chip with antenna. You don't have to use this certain WiFi chipset; I chose this one because it has solid reviews and rather cheap.  If you want to figure out what other chips are available to use, check [WikiDevi](https://wikidevi.com/wiki/Main_Page) or read up this useful [article by Aircrack](https://www.aircrack-ng.org/doku.php?id=compatibility_drivers).
