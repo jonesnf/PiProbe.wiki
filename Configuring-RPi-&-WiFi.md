@@ -15,5 +15,15 @@ After logging into your RPi, we are now able to configure our external WiFi chip
 sudo iw phy phy1 interface add mon1 type monitor
 // check to make sure this action worked
 iw dev
+// or
 iwconfig
 ```
+I won't go into explanation of the following commands, but you are more than welcome to check the `man` pages (e.g. `man iw`).
+
+### Perl DBI and MySQL
+The last configuration steps are just downloading Perl DBI module to be able to talk to a SQL database, and downloading MySQL. Use the following commands:
+```
+sudo apt-get install libdbd-sqlite3-perl
+sudo apt-get install mysql-server
+```
+For those new to both the Perl DBI module (or Perl in general), or MySQL, TutorialsPoint.com has some good pages to start off with. [Perl DBI Tut](https://www.tutorialspoint.com/perl/perl_database_access.htm)[MySQL Tut](https://www.tutorialspoint.com/mysql/index.htm)
