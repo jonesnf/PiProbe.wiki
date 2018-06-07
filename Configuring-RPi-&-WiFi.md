@@ -26,4 +26,4 @@ The last configuration steps are just downloading Perl DBI module to be able to 
 sudo apt-get install libdbd-sqlite3-perl
 sudo apt-get install mysql-server
 ```
-For those new to both the Perl DBI module (or Perl in general), or MySQL, TutorialsPoint.com has some good pages to start off with. [Perl DBI Tut](https://www.tutorialspoint.com/perl/perl_database_access.htm)[MySQL Tut](https://www.tutorialspoint.com/mysql/index.htm)
+For those new to both the Perl DBI module (or Perl in general), or MySQL, TutorialsPoint.com has some good pages to start off with. [Perl DBI Tut](https://www.tutorialspoint.com/perl/perl_database_access.htm) / [MySQL Tut](https://www.tutorialspoint.com/mysql/index.htm)
