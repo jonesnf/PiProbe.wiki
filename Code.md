@@ -1,3 +1,5 @@
+All the code can be found [here](https://github.com/jonesnf/PiProbe)
+
 ### probe.pl
 This is the main script that my project is based on. It is nothing more than a script to run a command, parse the data, and save in a database.  The command being run is:
 ```
@@ -12,4 +14,4 @@ The first script simply parses the vendor names from the OUI text file listed ab
 This script can be used to clear out your main database when it gets cluttered with devices if you want to. This was mostly used for debugging.
 
 ### MySQL Note
-Please note that I built two tables in my database: 'devices', and 'oui'.  These tables have various columns and attributes that I have not shown, so just make sure that you edit the scripts to conform to your database/table setup (correct columns, table names). 
+Please note that I built two tables in my database: 'devices', and 'oui'.  These tables have various columns and attributes that I have not shown, so just make sure that you edit the scripts to conform to your database/table setup (correct columns/table names). 
