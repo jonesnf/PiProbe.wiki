@@ -20,6 +20,8 @@ iwconfig
 ```
 I won't go into explanation of the following commands, but you are more than welcome to check the `man` pages (e.g. `man iw`).
 
+NOTE: make sure your chipset can support this functionality
+
 ### Perl DBI and MySQL
 The last configuration steps are just downloading Perl DBI module to be able to talk to a SQL database, and downloading MySQL. Use the following commands:
 ```
