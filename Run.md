@@ -8,4 +8,8 @@ To run `probe.pl`:
 ```
 sudo ./probe.pl <database_name> <username> <password>
 ```
+Output in MySQL `devices` table: 
+![](https://github.com/jonesnf/PiProbe/blob/master/img/DevicesTable_02.png)
+
+
 
