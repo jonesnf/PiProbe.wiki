@@ -10,3 +10,6 @@ The first script simply parses the vendor names from the OUI text file listed ab
 
 ### clear_db.pl
 This script can be used to clear out your main database when it gets cluttered with devices if you want to. This was mostly used for debugging.
+
+### MySQL Note
+Please note that I built two tables in my database: 'devices', and 'oui'.  These tables have various columns and attributes that I have not shown, so just make sure that you edit the scripts to conform to your database/table setup (correct columns, table names). 
